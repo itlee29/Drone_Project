@@ -11,6 +11,6 @@ Drone Controller V2 is my first drone controller, designed to to 3 simple things
 
 The NRF24l01 should be using the PA antenna, and I HIGHLY suggest placing a coupling capacitor between the 3.3V and GND. Otherwise, good luck recovering your drone once it browns out.
 
-Feel free to use this software in other drone projects!!! However, if you do, please give me credit :)
+Feel free to use this software in other drone projects!!! However, if you end up sharing/reposting it, please give me credit :)
 
 Bye!
